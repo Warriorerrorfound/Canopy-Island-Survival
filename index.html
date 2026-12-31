@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10241f">
+  <title>Canopy | Island Survival</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <svg class="iconSprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="i-pack" viewBox="0 0 24 24"><path d="M8 7V5a4 4 0 0 1 8 0v2M6 9a4 4 0 0 1 4-4h4a4 4 0 0 1 4 4v11H6Z"/><path d="M6 12h12M9 15h6v4H9z"/></symbol>
+    <symbol id="i-craft" viewBox="0 0 24 24"><path d="m4 19 10-10m-3-4 3-3 7 7-3 3-3-3-3 1-3-3z"/></symbol>
+    <symbol id="i-build" viewBox="0 0 24 24"><path d="m2 13 10-9 10 9M5 12v8h14v-8M9 20v-6h6v6"/></symbol>
+    <symbol id="i-map" viewBox="0 0 24 24"><path d="m3 6 6-3 6 3 6-3v15l-6 3-6-3-6 3zM9 3v15m6-12v15"/></symbol>
+    <symbol id="i-view" viewBox="0 0 24 24"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></symbol>
+    <symbol id="i-chat" viewBox="0 0 24 24"><path d="M4 5h16v12H9l-5 4zM8 10h8m-8 3h5"/></symbol>
+    <symbol id="i-sound" viewBox="0 0 24 24"><path d="M3 9h4l5-4v14l-5-4H3zM16 8a6 6 0 0 1 0 8m3-11a10 10 0 0 1 0 14"/></symbol>
+    <symbol id="i-mute" viewBox="0 0 24 24"><path d="M3 9h4l5-4v14l-5-4H3zM16 9l5 6m0-6-5 6"/></symbol>
+    <symbol id="i-help" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9 9a3 3 0 0 1 6 0c0 2-3 2-3 5m0 2v1"/></symbol>
+    <symbol id="i-pause" viewBox="0 0 24 24"><path d="M8 5v14m8-14v14"/></symbol>
+    <symbol id="i-heart" viewBox="0 0 24 24"><path d="M12 20 4 12a5 5 0 0 1 8-6 5 5 0 0 1 8 6z"/></symbol>
+    <symbol id="i-food" viewBox="0 0 24 24"><path d="M5 3v7m3-7v7M2 3v6c0 3 6 3 6 0m-3 3v9M17 3c-4 4-4 9 0 10v8m0-18v10"/></symbol>
+    <symbol id="i-water" viewBox="0 0 24 24"><path d="M12 2c-2 5-7 9-7 14a7 7 0 0 0 14 0c0-5-5-9-7-14z"/></symbol>
+    <symbol id="i-warm" viewBox="0 0 24 24"><path d="M12 2c2 5-2 7 2 10 2-2 3-4 3-6 4 5 4 9 2 12-3 5-11 5-14 0-3-5 1-9 4-12 0 4 1 6 3 7 2-4 2-7 0-11z"/></symbol>
+    <symbol id="i-energy" viewBox="0 0 24 24"><path d="m13 2-9 12h7l-1 8 10-13h-7z"/></symbol>
+    <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M20 3C8 3 3 8 5 16c8 4 16-2 15-13ZM4 21 16 8"/></symbol>
+    <symbol id="i-tent" viewBox="0 0 24 24"><path d="m2 20 10-16 10 16H2Zm5 0 5-10 5 10M11 4l2-2m-2 0 2 2"/></symbol>
+    <symbol id="i-home" viewBox="0 0 24 24"><path d="m2 11 10-8 10 8M5 10v11h14V10m-9 11v-8h4v8"/></symbol>
+    <symbol id="i-stone" viewBox="0 0 24 24"><path d="m3 15 4-8 8-3 6 7-3 8H6zM7 7l5 7 9-3m-9 3-6 5"/></symbol>
+    <symbol id="i-log" viewBox="0 0 24 24"><path d="m5 12 11-8c4 0 7 4 5 7l-10 9M5 12c-4 2-3 7 1 9s8-2 7-5-5-6-8-4z"/><path d="M7 15c-2 1-1 4 1 4s3-2 1-4z"/></symbol>
+    <symbol id="i-fruit" viewBox="0 0 24 24"><path d="M12 8c-4-5-10 0-8 7s6 8 8 5c3 3 7 1 8-5s-4-12-8-7zm0 0c0-3 1-5 4-6"/></symbol>
+  </svg>
+  <section id="intro" class="intro" role="dialog" aria-modal="true" aria-labelledby="introTitle">
+    <div id="introArt" class="introArt" aria-hidden="true"></div>
+    <div class="introVignette" aria-hidden="true"></div>
+    <header class="introHeader">
+      <div class="introBrand"><span class="introBrandMark" aria-hidden="true">△</span><div><b>CANOPY</b><small>ISLAND SURVIVAL</small></div></div>
+      <div class="introHeaderActions"><button id="introSound" type="button">Sound on</button><button id="introSkip" type="button">Skip to mission</button></div>
+    </header>
+    <div class="introBottom">
+      <div class="introCopy">
+        <div id="introChapter" class="introChapter">CHAPTER 01 / 04</div>
+        <h1 id="introTitle">Beyond the charts</h1>
+        <p id="introText"></p>
+        <div id="introDialogue" class="introDialogue" style="display:none"></div>
+        <div id="introSteps" class="introSteps" style="display:none"><span>01 Gather</span><span>02 Build</span><span>03 Sail</span></div>
+        <div id="introModes" class="introModes" style="display:none" aria-label="Choose game mode">
+          <button id="introNormal" type="button" aria-pressed="true"><b>Normal</b><small>Standard survival and exploration</small></button>
+          <button id="introStory" type="button" aria-pressed="false"><b>Story</b><small>Gentler survival and guided supplies</small></button>
+        </div>
+      </div>
+      <div class="introTimeline"><input id="introSeek" type="range" min="0" max="30" step=".1" value="0" aria-label="Opening playback position"><span id="introTime">00:00 / 00:30</span></div>
+      <div class="introControls">
+        <div class="introProgress" aria-label="Story chapters">
+          <button id="introDot0" aria-label="Chapter 1"></button><button id="introDot1" aria-label="Chapter 2"></button>
+          <button id="introDot2" aria-label="Chapter 3"></button><button id="introDot3" aria-label="Mission"></button>
+        </div>
+        <div class="introNav"><button id="introAuto" type="button" aria-pressed="true">Dialogue on</button>
+          <button id="introBack" type="button">Back</button><button id="introNext" class="introPrimary" type="button">Next chapter →</button>
+        </div>
+      </div>
+    </div>
+  </section>
+  <canvas id="scene" aria-label="Three-dimensional jungle survival game" tabindex="0"></canvas>
+  <canvas id="weatherFX" aria-hidden="true"></canvas>
+  <section id="escapeOverlay" class="escapeOverlay hidden" aria-label="Boat escape scene">
+    <div class="escapeBar top"></div><div class="escapeBar bottom"></div>
+    <div class="escapeCaption"><small id="escapeChapter">01 / 04 · Departure</small><strong id="escapeCaption">Elena, it’s time. Let’s go.</strong></div>
+    <button id="skipEscape" type="button">Skip scene · Esc</button>
+  </section>
+  <div id="hud">
+    <header class="topbar">
+      <div class="brand"><div class="brandmark"><svg viewBox="0 0 40 40" fill="none"><path d="M4 29 15 9l5 9 5-12 12 23H4Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="m10 29 8-9 6 9M23 12l3 5 3-2" stroke="currentColor" stroke-width="1.5"/><path d="M5 33h30" stroke="currentColor" stroke-width="1.5"/></svg></div><div><div class="brandname">CANOPY</div><div class="eyebrow">ISLAND SURVIVAL</div></div></div>
+      <div class="compass"><span id="compassLeft">W</span><div class="compassCenter"><div class="ticks"></div><b id="heading">N</b></div><span id="compassRight">E</span></div>
+      <div class="topactions"><button id="soundButton" class="iconButton" title="Toggle sound" aria-label="Toggle sound"><svg class="uiIcon"><use href="#i-mute"/></svg></button><button id="helpButton" class="iconButton" title="Field guide (H)" aria-label="Field guide"><svg class="uiIcon"><use href="#i-help"/></svg></button><button id="pauseButton" class="iconButton" title="Pause" aria-label="Pause"><svg class="uiIcon"><use href="#i-pause"/></svg></button></div>
+    </header>
+    <section class="objective glass"><div class="sectionlabel"><span class="goldDot"></span> EXPEDITION <span class="objectiveIndex" id="objectiveIndex">01 / 04</span></div><div id="modeBadge" class="modeBadge">Normal mode</div><strong id="objectiveTitle">Secure your first camp</strong><p id="objectiveText">Gather branches, stones and leaves around the clearing.</p><div class="objectiveMeter"><i id="objectiveProgress"></i></div><div id="storyGuide" class="storyGuide" hidden><div id="storyChecklist"></div><div class="storyDirection"><span id="storyArrow">↑</span><span id="storyWaypoint"></span></div></div><div class="missionGoal">Final goal · Build a boat and escape</div></section>
+    <section class="minimapWrap"><div class="mapFrame"><canvas id="minimap" width="180" height="180" aria-label="Island minimap"></canvas><span class="north">N</span></div><div class="weatherReadout"><strong id="weatherName">Humid · Fair</strong><span id="clockText">Day 1 · 09:20</span></div></section>
+    <div id="crosshair" aria-hidden="true"></div>
+    <div id="interaction" class="interaction hidden"><div class="interior"><kbd id="interactionKey">E</kbd><span id="interactionText"></span></div><div class="progressTrack"><div id="actionProgress"></div></div></div>
+    <div id="notice" class="notice hidden" role="status"></div>
+    <section class="vitals glass"><div class="sectionlabel">SURVIVAL STATUS</div><div id="vitalRows"></div></section>
+    <div id="sisterBubble" class="sisterBubble glass hidden" role="status"><b>ELENA</b><span id="sisterBubbleText"></span></div>
+    <section class="companion glass"><div class="sisterPortrait"><svg viewBox="0 0 48 48" fill="none"><path d="M9 48c2-11 7-16 16-16s13 5 16 16" fill="#47716b"/><path d="M14 22c-1-12 4-18 12-18 9 0 13 7 12 19l-3 13H14Z" fill="#2e2925"/><path d="M21 28h8l1 8-5 4-6-4z" fill="#a97054"/><path d="M16 17c1-8 6-12 12-10 6 2 8 8 7 15-1 6-6 11-11 11-5-1-9-8-8-16Z" fill="#c18b68"/><path d="M15 20c-1-9 3-16 11-17 7 0 12 5 12 15-5-2-9-6-11-10-3 6-7 10-12 12Z" fill="#342923"/><path d="m19 19 4-1m5 0 4 1" stroke="#503b2e" stroke-width="1.4"/><path d="m19 21 3 0m7 0h3m-7 1-1 4 2 1m-4 2c2 1 4 1 6-1" stroke="#744e3b" stroke-width="1.2" stroke-linecap="round"/><path d="M17 8c3-4 8-5 12-4M15 15c2-6 6-9 10-11" stroke="#645044" stroke-width="1" stroke-linecap="round"/><path d="m15 37 7 8 3-5 4 5 5-8" stroke="#a1aa88" stroke-width="1.4"/></svg></div><div><div class="sectionlabel">COMPANION</div><strong>Elena</strong><div class="sisterStatus"><i></i><span id="sisterStatus">Following</span></div></div><button id="talkButton" class="talkButton" title="Talk to Elena (T)" aria-label="Talk to Elena"><svg class="uiIcon"><use href="#i-chat"/></svg><kbd>T</kbd></button></section>
+    <div id="hotbar" class="hotbar" aria-label="Held items"></div>
+    <nav class="quickbar" aria-label="Game controls">
+      <button data-panel="inventory"><svg class="uiIcon"><use href="#i-pack"/></svg><span>Inventory</span><kbd>I</kbd></button>
+      <button data-panel="craft"><svg class="uiIcon"><use href="#i-craft"/></svg><span>Craft</span><kbd>C</kbd></button>
+      <button data-panel="build"><svg class="uiIcon"><use href="#i-build"/></svg><span>Build</span><kbd>B</kbd></button>
+      <button data-panel="map"><svg class="uiIcon"><use href="#i-map"/></svg><span>Map</span><kbd>M</kbd></button>
+      <button id="viewButton"><svg class="uiIcon"><use href="#i-view"/></svg><span id="viewLabel">Third person</span><kbd>V</kbd></button>
+    </nav>
+    <button id="toolButton" class="toolStatus" title="Cycle field tool or dismount"><svg class="uiIcon"><use href="#i-craft"/></svg><span id="toolLabel">No tool equipped</span><kbd id="toolKey">G</kbd></button>
+    <div class="movehint">W A S D <span>move</span> · LMB <span>gather / dismantle</span> · RMB <span>place</span> · H <span>guide</span></div>
+  </div>
+  <div id="overlay" class="overlay hidden"><div class="panel" role="dialog" aria-modal="true" aria-labelledby="panelTitle"><div class="panelTop"><div><div class="eyebrow" id="panelKicker">FIELD JOURNAL</div><h1 id="panelTitle"></h1></div><button id="closePanel" class="iconButton" aria-label="Close panel">×</button></div><div id="panelBody"></div></div></div>
+  <div id="fatal" class="fatal hidden"><h1>3D graphics unavailable</h1><p>Enable WebGL in your browser and reload this page.</p></div>
+  <script src="engine.js"></script><script src="world.js"></script><script src="characters.js"></script><script src="animals.js"></script><script src="audio.js"></script><script src="items.js"></script><script src="cinema-data.js"></script><script src="cinema-audio.js"></script><script src="intro.js"></script><script src="game.js"></script>
+</body>
+</html>
